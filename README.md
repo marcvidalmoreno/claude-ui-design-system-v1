@@ -6,7 +6,7 @@ A design-system-style catalog of every interface element Claude can show in the 
 
 > **This is v1**, the first single-page draft (31 Oct 2026). It grew into the Astro site: https://github.com/marcvidalmoreno/claude-ui-field-guide
 
-**Live:** (v1 link added after deploy)
+**Live:** https://claude-ui-design-system-v1.vercel.app · v2 (Astro site): https://claude-ui-field-guide.vercel.app
 
 ## Status
 
